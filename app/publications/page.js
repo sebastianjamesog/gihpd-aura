@@ -14,16 +14,7 @@ const books = [
     desc: "A compelling portrait of India's transformative leader, exploring his vision, governance philosophy, and the policies shaping modern India's trajectory on the world stage.",
     img: "/books/modi-zealous-indian-visionary.png",
   },
-  {
-    title: "Total Health Through Alternative Medicines",
-    desc: "A comprehensive guide to holistic wellness through alternative healing practices including acupuncture, herbal remedies, and integrative medicine for complete well-being.",
-    img: "/books/total-health-alternative-medicines.png",
-  },
-  {
-    title: "സമാന്തര ചികിത്സയിലൂടെ സമ്പൂർണ ആരോഗ്യം",
-    desc: "The Malayalam edition of Total Health Through Alternative Medicines — making holistic health knowledge accessible to Kerala's readers in their native language.",
-    img: "/books/samanthara-chikitsayilude-sampurna-arogyam.png",
-  },
+
   {
     title: "Successful Entrepreneurship",
     desc: "Succesful Enterprenurship is a motivational book by Dr V.Mohandas The Book Describes the various aspect of Business and the Success Stories of various Business men world over.",

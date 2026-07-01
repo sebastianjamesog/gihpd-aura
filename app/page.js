@@ -107,7 +107,7 @@ export default function HomePage() {
             </h2>
             <div className="w-12 h-0.5 bg-secondary mx-auto mt-6"></div>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8">
+          <div className="flex flex-wrap justify-center gap-8">
             {[
               {
                 title: "Narendra Modi – The Architect of India\u2019s Resurgence",
@@ -118,19 +118,11 @@ export default function HomePage() {
                 img: "/books/modi-zealous-indian-visionary.png",
               },
               {
-                title: "Total Health Through Alternative Medicines",
-                img: "/books/total-health-alternative-medicines.png",
-              },
-              {
-                title: "\u0D38\u0D2E\u0D3E\u0D28\u0D4D\u0D24\u0D30 \u0D1A\u0D3F\u0D15\u0D3F\u0D24\u0D4D\u0D38\u0D2F\u0D3F\u0D32\u0D42\u0D1F\u0D46 \u0D38\u0D2E\u0D4D\u0D2A\u0D42\u0D7C\u0D23 \u0D06\u0D30\u0D4B\u0D17\u0D4D\u0D2F\u0D02",
-                img: "/books/samanthara-chikitsayilude-sampurna-arogyam.png",
-              },
-              {
                 title: "Successful Entrepreneurship",
                 img: "/books/successful-entrepreneurship.png",
               },
             ].map((book) => (
-              <div key={book.title} className="group text-center">
+              <div key={book.title} className="group text-center w-[220px]">
                 <div className="aspect-[3/4] overflow-hidden rounded-lg bg-surface-container mb-5 shadow-md group-hover:shadow-xl transition-shadow duration-300">
                   <Image
                     src={book.img}
