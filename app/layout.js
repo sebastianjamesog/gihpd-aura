@@ -56,7 +56,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://gihpd.com",
+    url: "https://gihpd.in",
     siteName: "GIHPD – Global Institute of Human Potential Development",
     title: "GIHPD – Global Institute of Human Potential Development",
     description:
@@ -92,8 +92,8 @@ const jsonLd = {
   "@type": "Organization",
   name: "Global Institute of Human Potential Development",
   alternateName: "GIHPD",
-  url: "https://gihpd.com",
-  logo: "https://gihpd.com/favicon.png",
+  url: "https://gihpd.in",
+  logo: "https://gihpd.in/favicon.png",
   description:
     "GIHPD (Global Institute of Human Potential Development) is led by Dr. V. Mohan Das — Author, Entrepreneur & Trainer dedicated to shaping future entrepreneurs.",
   founder: {

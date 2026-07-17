@@ -1,7 +1,7 @@
 // This file auto-generates /sitemap.xml for Google Search Console
 // Update SITE_URL to your actual deployed domain
 
-const SITE_URL = "https://gihpd.com";
+const SITE_URL = "https://gihpd.in";
 
 export default function sitemap() {
   return [
