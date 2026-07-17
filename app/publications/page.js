@@ -3,9 +3,10 @@ import Footer from "../components/Footer";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Publications & Books | Global institute of human potential development",
+  title: "Publications & Books by Dr. V. Mohan Das | GIHPD",
   description:
-    "Explore the published works and books of Dr. V. Mohan Das — covering entrepreneurship, leadership, alternative medicine, and national vision.",
+    "Explore books and publications by Dr. V. Mohan Das — Author at GIHPD (Global Institute of Human Potential Development). Covering entrepreneurship, leadership, and national vision.",
+  keywords: ["GIHPD publications", "Dr. V. Mohan Das books", "Successful Entrepreneurship book", "Narendra Modi book", "Kerala author books"],
 };
 
 const books = [

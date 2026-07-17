@@ -3,9 +3,30 @@ import Footer from "../components/Footer";
 import Image from "next/image";
 
 export const metadata = {
-  title: "About | Global institute of human potential development",
+  title: "About Dr. V. Mohan Das | GIHPD",
   description:
-    "Learn about Dr. V. Mohan Das — his academic journey, credentials, mission, and vision for transforming entrepreneurship education.",
+    "Learn about Dr. V. Mohan Das — Founder of GIHPD (Global Institute of Human Potential Development). MSc, MBA, PhD, MD Acupuncture. Author, Entrepreneur & Trainer dedicated to transforming entrepreneurship education in India.",
+  keywords: [
+    "GIHPD",
+    "Global Institute of Human Potential Development",
+    "Dr. V. Mohan Das",
+    "About Dr Mohan Das",
+    "Kerala Entrepreneur",
+    "PhD Author India",
+  ],
+  openGraph: {
+    title: "About Dr. V. Mohan Das | GIHPD",
+    description:
+      "MSc, MBA, PhD, MD Acupuncture. Author, Entrepreneur & Trainer. Founder of GIHPD — Global Institute of Human Potential Development.",
+    images: [
+      {
+        url: "https://r2.fivemanage.com/p7kQtWA6MKLoKEvkBYAOd/HeroPic.png",
+        width: 1200,
+        height: 630,
+        alt: "Dr. V. Mohan Das – GIHPD",
+      },
+    ],
+  },
 };
 
 export default function AboutPage() {

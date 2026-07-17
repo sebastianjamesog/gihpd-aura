@@ -3,9 +3,10 @@ import Footer from "../components/Footer";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Contact & Collaboration | Global institute of human potential development",
+  title: "Contact Dr. V. Mohan Das | GIHPD",
   description:
-    "Get in touch with Dr. V. Mohan Das for keynote speaking, research collaborations, media inquiries, or general questions.",
+    "Get in touch with Dr. V. Mohan Das (GIHPD) for keynote speaking, research collaborations, media inquiries, or general questions about the Global Institute of Human Potential Development.",
+  keywords: ["GIHPD contact", "Dr. V. Mohan Das contact", "keynote speaker Kerala", "Global Institute of Human Potential Development"],
 };
 
 export default function ContactPage() {
